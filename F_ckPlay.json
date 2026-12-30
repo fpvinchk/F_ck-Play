@@ -1,0 +1,58 @@
+{
+  "repo": {
+    "name": "fpvinchk-apps",
+    "author": "fpvinchk",
+    "github": "https://github.com/fpvinchk/F_ck-Play",
+    "verified": true
+  },
+  "apps": [
+    {
+      "id": "dev.fckplay.bobaai",
+      "name": "BobaAI",
+      "version": "1.0-beta",
+      "author": "fpvinchk",
+      "description": "локальный AI-ассистент",
+      "platform": ["windows", "linux"],
+      "files": [
+        {
+          "name": "bobaai.exe",
+          "platform": "windows",
+          "size": 25165824,
+          "sha256": "a3f2b8c9d1e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f901"
+        }
+      ]
+    },
+    {
+      "id": "dev.fckplay.corefluxos",
+      "name": "CoreFluxOS",
+      "version": "0.1-alpha",
+      "author": "fpvinchk",
+      "description": "кастомная ОС на базе linux",
+      "platform": ["android"],
+      "files": [
+        {
+          "name": "cfos.apk",
+          "platform": "android",
+          "size": 536870912,
+          "sha256": "b9c3e1f0a2d4c6e8f0a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3"
+        }
+      ]
+    },
+    {
+      "id": "dev.fckplay.fpvsimconfig",
+      "name": "FPV Sim Config",
+      "version": "2.1.0",
+      "author": "drone_dev",
+      "description": "настройка симулятора для fpv",
+      "platform": ["android", "windows"],
+      "files": [
+        {
+          "name": "fpvsim.apk",
+          "platform": "android",
+          "size": 8388608,
+          "sha256": "c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5"
+        }
+      ]
+    }
+  ]
+}
