@@ -1,2 +1,26 @@
-# F_ck-Play
-ENG:open-source google play alternative for android, windows &amp; linux. community repos on github, sha-256 verified downloads, material 3. built with kotlin multiplatform. RU:открытая замена google play для android, windows и linux. репозитории сообщества на github, проверка файлов по sha-256, material 3. kotlin multiplatform.
+# F_ck Play
+
+открытая замена google play для android, windows и linux.
+open-source google play alternative. kotlin multiplatform + material 3.
+
+## как это работает
+- разработчики создают репозиторий на github и кладут туда файлы (.apk, .exe, .deb)
+- рядом лежит `F_ckPlay.json` — описание приложений, размеры и sha-256 хеши
+- клиент сверяет хеш перед установкой: файл подменили — загрузка отменяется
+- значок «верифицировано» получают репозитории, проверенные вручную
+
+## статус
+🚧 ранняя разработка. готов веб-прототип интерфейса.
+
+## план
+- [x] идея и архитектура
+- [x] веб-прототип (material 3)
+- [ ] mvp 1.0.0 — каталог, карточки приложений, загрузка с проверкой хеша
+- [ ] плагины (чекеры файлов по открытым базам)
+- [ ] кастомные темы material you
+
+## стек
+kotlin multiplatform • compose multiplatform • серверы на hf spaces
+
+## лицензия
+mit
